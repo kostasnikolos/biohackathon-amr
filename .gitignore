@@ -1,0 +1,7 @@
+data/
+*.pdb
+*.cif
+*.fasta
+__pycache__/
+.venv/
+.DS_Store
